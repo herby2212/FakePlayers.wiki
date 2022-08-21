@@ -46,4 +46,4 @@ This mode, in contrast to the normal mode, also simulates the players in your wo
 
 ### Names
 * A list of names that represent the fake players names.
-* The lists size should be equal or higher to the set amount of players to fake (OnlinePlayers).
+* The lists size should be equal or higher to the set amount of players to fake ([OnlinePlayers](https://github.com/herby2212/FakePlayers/wiki/Config#onlineplayers)).
