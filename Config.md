@@ -44,6 +44,11 @@ This mode, in contrast to the normal mode, also simulates the players in your wo
 * If enabled the player heads in the tablist get the skin according to their name.
 * _default: `true`_
 
+### BlockCommandsToFakePlayers
+* If enabled commands that are sent to a FakePlayer or containing a FakePlayer will be blocked
+  * The command sender will receive no error message e.g. when sending a message to a FakePlayer it looks like he didn't answer
+* _default: `true`_
+
 ### Names
 * A list of names that represent the fake players names.
 * The lists size should be equal or higher to the set amount of players to fake ([OnlinePlayers](https://github.com/herby2212/FakePlayers/wiki/Config#onlineplayers)).
